@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "6b33bbeafd7fd95fcc0beb62"
+  },
+  "code": "HDIT 12103",
+  "title": "Website Design and Development",
+  "credits": 15
+},
+{
+  "_id": {
+    "$oid": "6b33bbeafd7fd95fcc0beb63"
+  },
+  "code": "HDIT 12104",
+  "title": "Database Systems",
+  "credits": 15
+},
+{
+  "_id": {
+    "$oid": "6b33bbeafd7fd95fcc0beb64"
+  },
+  "code": "HDIT 12105",
+  "title": "Networking",
+  "credits": 15
+}]
